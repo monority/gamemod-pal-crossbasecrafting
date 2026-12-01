@@ -59,4 +59,4 @@ The result is `CrossBaseCrafting.dll`, packaged as `dlls/main.dll`.
 
 ## License
 
-Proprietary, use-only. See LICENSE. Source redistribution and derivative works are not permitted.
+MIT. See LICENSE.
